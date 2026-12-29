@@ -1,0 +1,16 @@
+{
+	"name": "adf291225",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d184d75f-f28d-4fd9-8599-e226624e9d9b",
+		"tenantId": "0fd96f6b-63d6-4590-ba0a-d28dc020d33e"
+	}
+}
